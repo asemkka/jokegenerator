@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JokeGen</title>
+  <link rel="icon" type="image/svg+xml" id="favicon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#jokes"><img class="logo-img" data-img="grass" alt=""><b>JokeGen</b></a>
+    <nav class="nav">
+      <button class="nav-btn active" data-view="jokes" data-i18n="navJokes">Jokes</button>
+      <span class="divider"></span>
+      <button class="nav-btn" data-view="favorites"><span class="heart-ico">♡</span> <span data-i18n="navFav">Favorites</span></button>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button class="lang-btn active" data-lang="en">EN</button>
+      <button class="lang-btn" data-lang="ru">RU</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="view-jokes" class="view">
+      <div class="deco deco-creeper" aria-hidden="true">
+        <img data-img="creeper" alt="">
+        <svg class="marks" viewBox="0 0 40 40"><path d="M14 4 L22 20 M2 30 L20 32" stroke="#26233f" stroke-width="5" stroke-linecap="round"/></svg>
+      </div>
+      <div class="deco deco-block" aria-hidden="true">
+        <img data-img="grass" alt="">
+        <svg class="marks" viewBox="0 0 40 40"><path d="M4 4 L10 12 M18 2 L26 10" stroke="#26233f" stroke-width="4" stroke-linecap="round"/></svg>
+      </div>
+      <div class="deco deco-px" aria-hidden="true"></div>
+
+      <h1 data-i18n="title">Joke Generator</h1>
+      <p class="sub" data-i18n="subtitle">Choose a category and get a random joke!</p>
+
+      <div class="cats" id="cats"></div>
+
+      <div class="card" id="card" aria-live="polite">
+        <button class="fav-btn" id="favBtn" aria-label="Favorite">♡</button>
+        <p class="q" id="jokeQ"></p>
+        <p class="a" id="jokeA"></p>
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-dark" id="genBtn"><span class="spin">⟳</span> <span data-i18n="generate">Generate Joke</span></button>
+        <button class="btn btn-light" id="copyBtn">⧉ <span id="copyLabel" data-i18n="copy">Copy</span></button>
+      </div>
+      <p class="source" id="source"></p>
+    </section>
+
+    <section id="view-favorites" class="view" hidden>
+      <h1 data-i18n="navFav">Favorites</h1>
+      <div class="fav-list" id="favList"></div>
+    </section>
+  </main>
+
+  <script src="images.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
