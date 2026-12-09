@@ -2,7 +2,13 @@
 
 Веб-приложение, которое показывает случайную шутку по выбранной категории. Есть избранное, копирование шутки и переключение языка EN/RU. Шутки загружаются из публичных API.
 
-
+ссылки:
+Presentation
+https://www.canva.com/design/DAHdKc_Fdwg/6_9VQ82CMf_kWZNj2kZJTg/view?utm_content=DAHdKc_Fdwg&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h902ccaedcf
+Figma design
+https://italic-toffee-49946060.figma.site
+git hub:
+https://asemkka.github.io/jokegenerator/
 
 ## Возможности
 
